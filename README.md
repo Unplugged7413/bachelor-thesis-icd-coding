@@ -14,3 +14,7 @@ clinical text. Focus of the thesis: rare diagnoses (few-shot / zero-shot).
 - `codiesp_exploration.ipynb` — exploratory analysis of the CodiEsp-D dataset
   (Zenodo 3837305): code frequency distribution (long tail), few-shot and
   zero-shot statistics, document lengths.
+
+- `codiesp_tfidf_baseline.ipynb` — TF-IDF + logistic regression baseline with the
+  fixed evaluation protocol (strict exact-match micro/macro F1, per-frequency-group
+  macro F1, R@k).
